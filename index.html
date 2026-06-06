@@ -1,0 +1,2652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Ashwin Clinic - Dwarka Nagar, Bengaluru</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Get professional, compassionate healthcare for everyday illnesses at Dr. Ashwin Clinic in Dwarka Nagar, Bengaluru. General consultations, pediatric care, and dermatology.">
+  <meta name="keywords" content="Ashwin Clinic, Dwarka Nagar Clinic, Bagalur Main Road Clinic, Doctor in Bengaluru, General Physician Bengaluru, Dr. Ashwin, Kattigenahalli clinic">
+  
+  <!-- OpenGraph Social Tags -->
+  <meta property="og:title" content="Dr. Ashwin Clinic | Trusted Care in Bengaluru">
+  <meta property="og:description" content="Professional, affordable, and compassionate medical care for your family. Located on Bagalur Main Road, Dwarka Nagar.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://ashwinclinic.in">
+  
+  <!-- Structured Schema Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Dr. Ashwin Clinic",
+      "alternateName": "Ashwin Clinic",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80",
+      "@id": "https://ashwinclinic.in#clinic",
+      "url": "https://ashwinclinic.in",
+      "telephone": "+91 99648 64813",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "20, Bagalur Main Rd, Chidananda Reddy Layout, Dwarka Nagar",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560064",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.121815,
+        "longitude": 77.625624
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "17:00",
+          "closes": "21:00"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91 99648 64813",
+        "contactType": "customer service",
+        "areaServed": "IN",
+        "availableLanguage": ["en", "kn", "hi"]
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Embedded Stylesheet -->
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM & ROOT VARIABLES
+       ========================================================================== */
+    :root {
+      --primary: #1A5276;
+      --primary-light: #2471A3;
+      --primary-dark: #113F5C;
+      --accent: #0D9488;
+      --accent-light: #0E9F90;
+      --accent-rgb: 13, 148, 136;
+      --text-dark: #1C2833;
+      --text-muted: #5D6D7E;
+      --bg-light: #F4F6F7;
+      --bg-white: #FFFFFF;
+      --bg-glass: rgba(255, 255, 255, 0.9);
+      --whatsapp: #25D366;
+      --whatsapp-dark: #128C7E;
+      --red-error: #C0392B;
+      --green-success: #27AE60;
+      
+      --font-headings: 'Outfit', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      
+      --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+      --shadow-md: 0 4px 15px rgba(26, 82, 118, 0.08);
+      --shadow-lg: 0 10px 30px rgba(26, 82, 118, 0.12);
+      
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --border-radius: 12px;
+      --max-width: 1200px;
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-dark);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-headings);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--primary-dark);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    img, iframe {
+      max-width: 100%;
+      border: 0;
+    }
+
+    /* ==========================================================================
+       3. TYPOGRAPHY & LAYOUT UTILITIES
+       ========================================================================== */
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-padding {
+      padding: 80px 0;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      margin-bottom: 12px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 50px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--bg-white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(26, 82, 118, 0.25);
+    }
+
+    .btn-accent {
+      background-color: var(--accent);
+      color: var(--bg-white);
+    }
+
+    .btn-accent:hover {
+      background-color: var(--accent-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(13, 148, 136, 0.25);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--primary);
+      color: var(--bg-white);
+      transform: translateY(-2px);
+    }
+
+    /* SVG Icons styling */
+    .icon {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       4. NAVIGATION HEADER
+       ========================================================================== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--bg-glass);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(26, 82, 118, 0.1);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .header-scrolled {
+      padding: 10px 0;
+      background-color: rgba(26, 82, 118, 0.98);
+      color: var(--bg-white);
+    }
+
+    .header-scrolled h1, .header-scrolled a {
+      color: var(--bg-white);
+    }
+
+    .header-scrolled .nav-link::after {
+      background: var(--bg-white);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+      transition: var(--transition);
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--bg-white);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .logo-text h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      background: linear-gradient(45deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transition: var(--transition);
+    }
+    
+    .header-scrolled .logo-text h1 {
+      background: none;
+      -webkit-text-fill-color: var(--bg-white);
+    }
+
+    .logo-text p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .header-scrolled .logo-text p {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-link {
+      font-family: var(--font-headings);
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      position: relative;
+      padding: 8px 0;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background: var(--accent);
+      transition: var(--transition);
+      border-radius: 2px;
+    }
+
+    .nav-link.active {
+      color: var(--accent) !important;
+    }
+    
+    .header-scrolled .nav-link.active {
+      color: #FFF !important;
+      font-weight: 700;
+    }
+
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hamburger {
+      display: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      color: var(--primary);
+    }
+
+    /* ==========================================================================
+       5. SINGLE PAGE CONTENT MANAGEMENT
+       ========================================================================== */
+    .page-section {
+      display: none;
+      animation: fadeInSection 0.5s ease-in-out forwards;
+    }
+
+    .page-section.active-section {
+      display: block;
+    }
+
+    @keyframes fadeInSection {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ==========================================================================
+       6. HOME PAGE SECTION
+       ========================================================================== */
+    /* Hero */
+    .hero-section {
+      background: linear-gradient(135deg, rgba(26, 82, 118, 0.95), rgba(11, 60, 93, 0.98)), url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      color: var(--bg-white);
+      padding: 100px 0 120px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 40px;
+      background: linear-gradient(to top, var(--bg-light), transparent);
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .hero-tagline {
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent-light);
+      margin-bottom: 20px;
+      display: inline-block;
+      background: rgba(13, 148, 136, 0.15);
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid rgba(13, 148, 136, 0.3);
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: var(--bg-white);
+      margin-bottom: 24px;
+      line-height: 1.15;
+    }
+
+    .hero-description {
+      font-size: 1.25rem;
+      margin-bottom: 40px;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 400;
+      max-width: 650px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero-btn-call {
+      background-color: var(--bg-white);
+      color: var(--primary-dark);
+    }
+    .hero-btn-call:hover {
+      background-color: var(--bg-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255,255,255,0.15);
+    }
+
+    /* Quick Stats */
+    .stats-container {
+      margin-top: -60px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .stat-card {
+      background: var(--bg-white);
+      padding: 30px 24px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+      border-top: 5px solid var(--primary);
+      transition: var(--transition);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(26, 82, 118, 0.15);
+    }
+
+    .stat-card:nth-child(2) {
+      border-top-color: var(--accent);
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-family: var(--font-headings);
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 5px;
+    }
+
+    .stat-card:nth-child(2) .stat-number {
+      color: var(--accent);
+    }
+
+    .stat-label {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .stat-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Home Services Snapshot */
+    .home-services-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+
+    .service-snap-card {
+      background: var(--bg-white);
+      padding: 30px 20px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid rgba(26, 82, 118, 0.05);
+    }
+
+    .service-snap-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(13, 148, 136, 0.2);
+    }
+
+    .service-snap-icon {
+      width: 60px;
+      height: 60px;
+      background: rgba(26, 82, 118, 0.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      margin: 0 auto 20px;
+      transition: var(--transition);
+    }
+
+    .service-snap-card:hover .service-snap-icon {
+      background: var(--accent);
+      color: var(--bg-white);
+      transform: scale(1.1);
+    }
+
+    .service-snap-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .service-snap-link {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Why Choose Us */
+    .why-us-section {
+      background-color: var(--bg-white);
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .why-us-image-container {
+      position: relative;
+    }
+
+    .why-us-image {
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+    }
+
+    .why-us-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: var(--bg-white);
+      padding: 24px 30px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-lg);
+      max-width: 250px;
+    }
+
+    .why-us-badge-num {
+      font-size: 2.25rem;
+      font-weight: 800;
+      font-family: var(--font-headings);
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .why-us-badge-text {
+      font-size: 0.95rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 20px;
+    }
+
+    .why-us-icon-wrapper {
+      width: 50px;
+      height: 50px;
+      background: rgba(13, 148, 136, 0.1);
+      color: var(--accent);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-us-info h3 {
+      font-size: 1.25rem;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+
+    .why-us-info p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+
+
+    /* Location Strip */
+    .location-strip {
+      background: var(--primary-dark);
+      color: var(--bg-white);
+      padding: 50px 0;
+    }
+
+    .location-strip-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .location-strip-info h2 {
+      color: var(--bg-white);
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .location-strip-info p {
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+    }
+
+    .location-details {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .loc-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .loc-item-icon {
+      color: var(--accent-light);
+    }
+
+    .location-map-mini {
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      height: 250px;
+    }
+
+    .location-map-mini iframe {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* ==========================================================================
+       7. SERVICES PAGE SECTION
+       ========================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .service-card {
+      background: var(--bg-white);
+      border-radius: var(--border-radius);
+      padding: 40px 30px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border-bottom: 5px solid transparent;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-bottom-color: var(--primary);
+    }
+
+    .service-card:nth-child(even):hover {
+      border-bottom-color: var(--accent);
+    }
+
+    .service-icon-box {
+      width: 64px;
+      height: 64px;
+      background: rgba(26, 82, 118, 0.08);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      margin-bottom: 24px;
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-icon-box {
+      background: var(--primary);
+      color: var(--bg-white);
+      transform: rotate(5deg);
+    }
+
+    .service-card:nth-child(even) .service-icon-box {
+      background: rgba(13, 148, 136, 0.08);
+      color: var(--accent);
+    }
+
+    .service-card:nth-child(even):hover .service-icon-box {
+      background: var(--accent);
+      color: var(--bg-white);
+    }
+
+    .service-title {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .service-description {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .service-learn-more {
+      font-weight: 600;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .service-learn-more:hover {
+      color: var(--accent);
+    }
+
+    /* Modal for Service Detail */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(28, 40, 51, 0.6);
+      backdrop-filter: blur(5px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-content {
+      background: var(--bg-white);
+      border-radius: var(--border-radius);
+      width: 90%;
+      max-width: 600px;
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      transform: scale(0.85);
+      transition: var(--transition);
+      max-height: 90vh;
+      overflow-y: auto;
+      overflow-x: hidden;
+      box-sizing: border-box;
+    }
+
+    .modal-overlay.active .modal-content {
+      transform: scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--bg-light);
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-dark);
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      background: #E5E8E8;
+      color: var(--red-error);
+    }
+
+    .modal-header-icon {
+      width: 50px;
+      height: 50px;
+      background: rgba(13, 148, 136, 0.1);
+      color: var(--accent);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .modal-title {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: var(--primary-dark);
+    }
+
+    .modal-body {
+      color: var(--text-dark);
+      margin-bottom: 30px;
+    }
+
+    .modal-body p {
+      margin-bottom: 15px;
+      font-size: 1rem;
+    }
+
+    .modal-bullet-list {
+      margin-left: 20px;
+      margin-bottom: 20px;
+      list-style-type: disc;
+    }
+
+    .modal-bullet-list li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       8. ABOUT PAGE SECTION
+       ========================================================================== */
+    .about-story-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .about-text h3 {
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+
+    .philosophy-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .phil-card {
+      background: var(--bg-light);
+      padding: 24px;
+      border-radius: var(--border-radius);
+      border-left: 4px solid var(--accent);
+    }
+
+    .phil-card h4 {
+      color: var(--primary-dark);
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .phil-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-clinic-img {
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    /* Doctor Profile */
+    .doctor-profile-section {
+      background: var(--bg-white);
+      padding: 80px 0;
+      border-radius: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .doctor-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .doctor-image-wrapper {
+      position: relative;
+      text-align: center;
+    }
+
+    .doctor-img {
+      border-radius: var(--border-radius);
+      width: 100%;
+      max-width: 350px;
+      height: 420px;
+      object-fit: cover;
+      box-shadow: var(--shadow-lg);
+      border: 6px solid var(--bg-light);
+    }
+
+    .doctor-tag {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: var(--accent);
+      color: var(--bg-white);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .doctor-info h3 {
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+
+    .doctor-subtitle {
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .doctor-bio {
+      color: var(--text-muted);
+      margin-bottom: 30px;
+      font-size: 1rem;
+    }
+
+    .doctor-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .meta-box {
+      background: var(--bg-light);
+      padding: 16px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .meta-icon {
+      color: var(--primary);
+    }
+
+    .meta-text h5 {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 2px;
+    }
+
+    .meta-text p {
+      font-weight: 700;
+      color: var(--primary-dark);
+      font-size: 0.95rem;
+    }
+
+    /* ==========================================================================
+       9. CONTACT PAGE SECTION
+       ========================================================================== */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+    }
+
+    .contact-info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 35px;
+    }
+
+    .contact-card-v2 {
+      background: var(--bg-white);
+      padding: 30px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      gap: 20px;
+    }
+
+    .contact-icon-circle {
+      width: 50px;
+      height: 50px;
+      background: rgba(26, 82, 118, 0.08);
+      color: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-card-v2:nth-child(2) .contact-icon-circle {
+      background: rgba(13, 148, 136, 0.08);
+      color: var(--accent);
+    }
+
+    .contact-card-v2-text h4 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    .contact-card-v2-text p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .hours-table {
+      width: 100%;
+      margin-top: 10px;
+      border-collapse: collapse;
+    }
+
+    .hours-table td {
+      padding: 6px 0;
+      font-size: 0.9rem;
+    }
+
+    .hours-table td:first-child {
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      color: var(--text-muted);
+    }
+
+    .hours-highlight {
+      color: var(--accent) !important;
+      font-weight: 700 !important;
+    }
+
+    /* Booking & Contact Form */
+    .contact-form-panel {
+      background: var(--bg-white);
+      padding: 40px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-title {
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+    }
+
+    .form-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 30px;
+    }
+
+    .form-group-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .form-input {
+      padding: 12px 16px;
+      border: 1px solid #D5DBDB;
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      outline: none;
+      transition: var(--transition);
+      background-color: var(--bg-light);
+    }
+
+    .form-input:focus {
+      border-color: var(--primary);
+      background-color: var(--bg-white);
+      box-shadow: 0 0 0 4px rgba(26, 82, 118, 0.1);
+    }
+
+    textarea.form-input {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-error {
+      font-size: 0.75rem;
+      color: var(--red-error);
+      font-weight: 500;
+      margin-top: 4px;
+      display: none;
+    }
+
+    /* Maps Block */
+    .contact-maps-section {
+      margin-top: 60px;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 400px;
+    }
+
+    .contact-maps-section iframe {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Success Submission Modal */
+    .success-modal {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .success-icon-wrapper {
+      width: 80px;
+      height: 80px;
+      background: rgba(39, 174, 96, 0.1);
+      color: var(--green-success);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .checkmark-svg {
+      width: 48px;
+      height: 48px;
+    }
+
+    .success-modal h3 {
+      font-size: 1.8rem;
+      color: var(--green-success);
+      margin-bottom: 12px;
+    }
+
+    .success-modal p {
+      color: var(--text-muted);
+      max-width: 400px;
+      margin-bottom: 24px;
+    }
+
+    /* ==========================================================================
+       10. PERSISTENT/FLOATING ELEMENTS & FOOTER
+       ========================================================================== */
+    /* Floating Buttons */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 56px;
+      height: 56px;
+      background-color: var(--whatsapp);
+      color: var(--bg-white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      z-index: 1000;
+      cursor: pointer;
+      transition: var(--transition);
+      animation: pulseWhatsApp 2s infinite;
+    }
+
+    .floating-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+      transform: scale(1.1) rotate(10deg);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+    }
+
+    .floating-whatsapp-tooltip {
+      position: absolute;
+      right: 70px;
+      background: var(--primary-dark);
+      color: var(--bg-white);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateX(10px);
+      transition: var(--transition);
+      box-shadow: var(--shadow-md);
+    }
+
+    .floating-whatsapp:hover .floating-whatsapp-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* Mobile Sticky Call Button */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: var(--primary);
+      color: var(--bg-white);
+      text-align: center;
+      padding: 16px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      width: 44px;
+      height: 44px;
+      background-color: var(--primary-dark);
+      color: var(--bg-white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+      z-index: 1000;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: var(--transition);
+    }
+
+    .back-to-top.visible {
+      opacity: 0.9;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      opacity: 1;
+      background-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    @keyframes pulseWhatsApp {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #1A252F;
+      color: #FFF;
+      padding: 60px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 1fr;
+      gap: 50px;
+      margin-bottom: 40px;
+    }
+
+    .footer-col h4 {
+      color: #FFF;
+      font-size: 1.2rem;
+      margin-bottom: 24px;
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    .footer-col h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 40px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .footer-about p {
+      color: #BDC3C7;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: #BDC3C7;
+      font-size: 0.95rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-light);
+      padding-left: 5px;
+    }
+
+    .footer-contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: #BDC3C7;
+    }
+
+    .footer-contact-item svg {
+      color: var(--accent-light);
+      margin-top: 3px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2C3E50;
+      padding-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.85rem;
+      color: #7F8C8D;
+    }
+
+    /* ==========================================================================
+       11. MEDIA QUERIES (RESPONSIVENESS)
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .home-services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about-story-grid, .why-us-grid, .doctor-grid, .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .doctor-img {
+        max-width: 300px;
+        height: auto;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 56px; /* Space for mobile sticky CTA */
+      }
+      
+      .section-padding {
+        padding: 50px 0;
+      }
+
+      .hero-title {
+        font-size: 2.25rem;
+      }
+
+      .hero-description {
+        font-size: 1.05rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .stats-container {
+        margin-top: -30px;
+      }
+
+      .home-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .location-strip-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .philosophy-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .form-group-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      /* Mobile Navigation Menu Drawer */
+      .hamburger {
+        display: block;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: var(--bg-white);
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 50px;
+        gap: 30px;
+        z-index: 999;
+        transition: var(--transition);
+        box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+      }
+
+      .nav-menu.open {
+        left: 0;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .mobile-sticky-call {
+        display: inline-flex;
+      }
+
+      .floating-whatsapp {
+        bottom: 76px;
+        right: 20px;
+      }
+
+      .back-to-top {
+        bottom: 142px;
+        right: 20px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .logo-text h1 {
+        font-size: 1.15rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .modal-content {
+        padding: 24px 20px;
+        width: 95%;
+        max-width: 100vw;
+        box-sizing: border-box;
+      }
+      .modal-title {
+        font-size: 1.5rem;
+      }
+      .modal-body {
+        margin-bottom: 20px;
+      }
+      .modal-bullet-list {
+        margin-left: 15px;
+      }
+      
+      /* Stacking hours table to prevent horizontal overflow */
+      .hours-table, .hours-table tbody, .hours-table tr, .hours-table td {
+        display: block;
+        width: 100%;
+        text-align: left !important;
+      }
+      .hours-table tr {
+        margin-bottom: 12px;
+        border-bottom: 1px solid rgba(26, 82, 118, 0.08);
+        padding-bottom: 8px;
+      }
+      .hours-table td {
+        padding: 2px 0;
+      }
+      .hours-table td:first-child {
+        font-weight: 700;
+        color: var(--primary-dark);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .home-services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-form-panel {
+        padding: 24px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER / NAVIGATION
+       ========================================================================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav-container">
+        <!-- Logo Area -->
+        <a href="#home" class="logo-area" onclick="navigateToSection('home')">
+          <div class="logo-icon">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <h1>Dr. Ashwin Clinic</h1>
+            <p>Family Practice Clinic</p>
+          </div>
+        </a>
+
+        <!-- Menu Drawer -->
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active" onclick="navigateToSection('home')">Home</a></li>
+          <li><a href="#services" class="nav-link" onclick="navigateToSection('services')">Services</a></li>
+          <li><a href="#about" class="nav-link" onclick="navigateToSection('about')">About Us</a></li>
+          <li><a href="#contact" class="nav-link" onclick="navigateToSection('contact')">Contact</a></li>
+          <!-- Mobile view only: dynamic nav items -->
+          <li style="margin-top: 20px;" class="hamburger-only">
+            <a href="tel:+919964864813" class="btn btn-primary" style="padding: 10px 24px; font-size: 0.95rem;">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              Call Clinic
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right Quick Contact CTA (Desktop/Tablet) -->
+        <div class="nav-cta">
+          <a href="tel:+919964864813" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">
+            <svg class="icon" style="width: 18px; height: 18px;" viewBox="0 0 24 24">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+            +91 99648 64813
+          </a>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+          <svg class="icon" style="width: 30px; height: 30px;" viewBox="0 0 24 24">
+            <path id="hamburgerIcon" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HOME PAGE SECTION
+         ========================================================================== -->
+    <section id="home" class="page-section active-section">
+      <!-- Hero Banner -->
+      <div class="hero-section">
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero-tagline">Compassionate Community Healthcare</span>
+            <h2 class="hero-title">Trusted Care for Everyday Illness</h2>
+            <p class="hero-description">Dr. Ashwin Clinic delivers premium primary care services on Bagalur Main Road. Walk-ins are always welcome!</p>
+            <div class="hero-buttons">
+              <a href="https://wa.me/919964864813?text=Hello%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Ashwin%20Clinic." target="_blank" class="btn btn-accent">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12.008.01c-6.611 0-11.948 5.338-11.948 11.997 0 2.097.546 4.142 1.587 5.946l-1.687 6.163 6.309-1.654c1.751.953 3.719 1.454 5.724 1.455 6.613 0 11.949-5.34 11.953-11.997.002-3.204-1.239-6.216-3.505-8.484-2.265-2.267-5.275-3.512-8.477-3.513zm6.59 16.59c-.263.702-1.471 1.367-2.133 1.467-.593.088-1.344.125-2.169-.137-3.457-1.491-5.714-4.97-5.887-5.201-.173-.23-1.408-1.865-1.408-3.563 0-1.698.891-2.536 1.207-2.878.316-.342.69-.428.92-.428.23 0 .46.001.66.012.212.011.495-.081.775.594.288.695.984 2.407 1.063 2.565.078.158.131.342.026.553-.106.211-.158.343-.316.527-.158.184-.331.411-.474.553-.158.157-.322.328-.138.643.184.314.818 1.348 1.756 2.185 1.207 1.076 2.225 1.408 2.54 1.566.316.158.516.13.716-.1.2-.23.86-.984 1.09-1.332.23-.348.46-.289.775-.174.315.116 1.869.881 2.185 1.039.316.158.533.242.612.368.079.125.079.726-.185 1.428z"/></svg>
+                WhatsApp Us
+              </a>
+              <a href="tel:+919964864813" class="btn hero-btn-call">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                Call +91 99648 64813
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="container stats-container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">10,000+</div>
+            <div class="stat-label">Happy Patients</div>
+            <div class="stat-desc">Treated with high clinical care since 2017</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">₹150</div>
+            <div class="stat-label">Consultation Fee</div>
+            <div class="stat-desc">High-quality, highly affordable medical advice</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">Walk-In</div>
+            <div class="stat-label">Walk-ins Welcome</div>
+            <div class="stat-desc">No pre-booking required. Visit during clinical hours.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Services Snapshot Links -->
+      <div class="section-padding">
+        <div class="container">
+          <div class="text-center">
+            <h2 class="section-title">Healthcare Solutions</h2>
+            <p class="section-subtitle">We diagnose and treat common ailments with modern clinical expertise. Click on any area to learn more.</p>
+          </div>
+          <div class="home-services-grid">
+            <div class="service-snap-card" onclick="goToService('fever')">
+              <div class="service-snap-icon">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M15 13V5c0-1.66-1.34-3-3-3S9 3.34 9 5v8c-1.21.91-2 2.37-2 4 0 2.76 2.24 5 5 5s5-2.24 5-5c0-1.63-.79-3.09-2-4zm-3-9c.55 0 1 .45 1 1v3h-2V5c0-.55.45-1 1-1z"/></svg>
+              </div>
+              <h3 class="service-snap-title">Fever Treatment</h3>
+              <span class="service-snap-link">View treatment &rarr;</span>
+            </div>
+            
+            <div class="service-snap-card" onclick="goToService('influenza')">
+              <div class="service-snap-icon">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 10h3l-4 4-4-4h3V8h2v4z"/></svg>
+              </div>
+              <h3 class="service-snap-title">Cold & Flu</h3>
+              <span class="service-snap-link">View treatment &rarr;</span>
+            </div>
+
+            <div class="service-snap-card" onclick="goToService('diarrhoea')">
+              <div class="service-snap-icon">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              </div>
+              <h3 class="service-snap-title">GI & Diarrhoea</h3>
+              <span class="service-snap-link">View treatment &rarr;</span>
+            </div>
+
+            <div class="service-snap-card" onclick="goToService('injections')">
+              <div class="service-snap-icon">
+                <!-- Syringe SVG -->
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                </svg>
+              </div>
+              <h3 class="service-snap-title">Injections</h3>
+              <span class="service-snap-link">View treatment &rarr;</span>
+            </div>
+
+            <div class="service-snap-card" onclick="goToService('consult')">
+              <div class="service-snap-icon">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+              </div>
+              <h3 class="service-snap-title">Consultation</h3>
+              <span class="service-snap-link">View treatment &rarr;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose Us -->
+      <div class="section-padding why-us-section">
+        <div class="container">
+          <div class="why-us-grid">
+            <div class="why-us-image-container">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Medical Consultation" class="why-us-image">
+              <div class="why-us-badge">
+                <div class="why-us-badge-num">10+ Yrs</div>
+                <div class="why-us-badge-text">Clinical Experience serving Bengaluru families</div>
+              </div>
+            </div>
+            
+            <div class="why-us-list">
+              <div>
+                <h2 class="section-title" style="margin-bottom: 10px;">Why Choose Us?</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px;">We are committed to providing accessible, professional primary care to help you and your family recover rapidly.</p>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-icon-wrapper">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </div>
+                <div class="why-us-info">
+                  <h3>Experienced Practitioner</h3>
+                  <p>Dr. Ashwin delivers dependable diagnosis and effective therapeutic recommendations for general ailments.</p>
+                </div>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-icon-wrapper">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                </div>
+                <div class="why-us-info">
+                  <h3>Walk-ins Welcome</h3>
+                  <p>No tedious online appointment booking. Simply walk in during our clinical hours and receive consultation quickly.</p>
+                </div>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-icon-wrapper">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+                </div>
+                <div class="why-us-info">
+                  <h3>Affordable Quality Care</h3>
+                  <p>Clinical visit starts at just ₹150. High-quality medications priced sensibly.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Strip with map -->
+      <div class="location-strip">
+        <div class="container">
+          <div class="location-strip-grid">
+            <div class="location-strip-info">
+              <h2>Visit Our Clinic</h2>
+              <p>Conveniently located on Bagalur Main Road in Dwarka Nagar, serving patients from Yelahanka, Kattigenahalli, and nearby localities.</p>
+              
+              <div class="location-details">
+                <div class="loc-item">
+                  <svg class="icon loc-item-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                  <span>20, Bagalur Main Rd, Chidananda Reddy Layout, Dwarka Nagar, Bengaluru 560064</span>
+                </div>
+                <div class="loc-item">
+                  <svg class="icon loc-item-icon" viewBox="0 0 24 24"><path d="M22 5.72l-4.24 4.24a8.995 8.995 0 0 1-1.27 1.27L20.73 15 22 13.73v-8zM2 18.28l4.24-4.24a8.995 8.995 0 0 1 1.27-1.27L3.27 9 2 10.27v8zm18.28-16L16 6.52a8.995 8.995 0 0 1-1.27-1.27L19 1.27 17.73 0H9.72L5.48 4.24A8.995 8.995 0 0 1 4.21 2.97L0.27 6.91l1.27 1.27 4.24-4.24a8.995 8.995 0 0 1 1.27 1.27L2.73 9.28l1.27 1.27 4.24-4.24c.46.22.95.39 1.48.51V20c0 1.1.9 2 2 2h4c1.1 0 2-.9 2-2v-3.18c.53-.12 1.02-.29 1.48-.51l4.24 4.24 1.27-1.27-4.24-4.24c.22-.46.39-.95.51-1.48H20c1.1 0 2-.9 2-2v-4c0-1.1-.9-2-2-2h-3.18c-.12-.53-.29-1.02-.51-1.48l4.24-4.24-1.27-1.27z"/></svg>
+                  <span>Consultations: Mon - Sat: 9 AM - 1 PM & 5 PM - 9 PM. Sunday Closed.</span>
+                </div>
+                <div class="loc-item" style="margin-top: 15px;">
+                  <a href="#contact" class="btn btn-accent" onclick="navigateToSection('contact')" style="padding: 10px 24px;">View Driving Directions</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-map-mini">
+              <!-- Google Map iframe Embed targeted to coordinates near address -->
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.6429598687796!2d77.62562477591873!3d13.121815111585802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1907cbcf958f%3A0xea84c8be1e6dc817!2s20%2C%20Bagalur%20Main%20Rd%2C%20Chidananda%20Reddy%20Layout%2C%20Dwarka%20Nagar%2C%20Kattigenahalli%2C%20Bengaluru%2C%20Karnataka%20560064!5e0!3m2!1sen!2sin!4v1717145000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SERVICES PAGE SECTION
+         ========================================================================== -->
+    <section id="services" class="page-section section-padding">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Clinical Services & Treatments</h2>
+          <p class="section-subtitle">Dedicated primary care and diagnostic solutions for everyday illnesses and general clinical needs.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Fever Treatment -->
+          <div class="service-card" id="srv-fever">
+            <div class="service-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M15 13V5c0-1.66-1.34-3-3-3S9 3.34 9 5v8c-1.21.91-2 2.37-2 4 0 2.76 2.24 5 5 5s5-2.24 5-5c0-1.63-.79-3.09-2-4zm-3-9c.55 0 1 .45 1 1v3h-2V5c0-.55.45-1 1-1z"/></svg>
+            </div>
+            <h3 class="service-title">Fever Treatment</h3>
+            <p class="service-description">Professional diagnosis and customized therapeutic regimens for all viral, bacterial, and seasonal fevers (e.g. malaria, dengue, typhoid).</p>
+            <div class="service-learn-more" onclick="openServiceModal('fever')">
+              Learn More 
+              <svg class="icon" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10  6l6 6-6 6-1.41-1.41z"/></svg>
+            </div>
+          </div>
+
+          <!-- 2. Influenza / Cold & Flu -->
+          <div class="service-card" id="srv-influenza">
+            <div class="service-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 10h3l-4 4-4-4h3V8h2v4z"/></svg>
+            </div>
+            <h3 class="service-title">Cold & Flu Management</h3>
+            <p class="service-description">Symptomatic respiratory care, sore throat remedies, rest management advice, and antiviral prescriptions for quick recovery.</p>
+            <div class="service-learn-more" onclick="openServiceModal('influenza')">
+              Learn More 
+              <svg class="icon" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10  6l6 6-6 6-1.41-1.41z"/></svg>
+            </div>
+          </div>
+
+          <!-- 3. Diarrhoea & GI Issues -->
+          <div class="service-card" id="srv-diarrhoea">
+            <div class="service-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <h3 class="service-title">Diarrhoea & GI Issues</h3>
+            <p class="service-description">Rehydration therapy plans, ORS, prescription anti-diarrhoeals, digestive wellness support, and specialized clinical dietary guidelines.</p>
+            <div class="service-learn-more" onclick="openServiceModal('diarrhoea')">
+              Learn More 
+              <svg class="icon" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10  6l6 6-6 6-1.41-1.41z"/></svg>
+            </div>
+          </div>
+
+          <!-- 4. Injection Therapy -->
+          <div class="service-card" id="srv-injections">
+            <div class="service-icon-box">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Injection Therapy</h3>
+            <p class="service-description">Safe administration of IM (Intramuscular) and IV (Intravenous) non-surgical injection treatments, including vitamin boosts and prescribed antibiotics.</p>
+            <div class="service-learn-more" onclick="openServiceModal('injections')">
+              Learn More 
+              <svg class="icon" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10  6l6 6-6 6-1.41-1.41z"/></svg>
+            </div>
+          </div>
+
+          <!-- 5. General Consultation -->
+          <div class="service-card" id="srv-consult">
+            <div class="service-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+            </div>
+            <h3 class="service-title">General Consultation</h3>
+            <p class="service-description">Comprehensive primary clinical assessment for headaches, fatigue, blood pressure monitoring, diabetes tracking, and preventative advice.</p>
+            <div class="service-learn-more" onclick="openServiceModal('consult')">
+              Learn More 
+              <svg class="icon" style="width: 16px; height: 16px;" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10  6l6 6-6 6-1.41-1.41z"/></svg>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ABOUT PAGE SECTION
+         ========================================================================== -->
+    <section id="about" class="page-section section-padding">
+      <div class="container">
+        <!-- Clinic Narrative -->
+        <div class="about-story-grid">
+          <div class="about-text">
+            <h2 class="section-title" style="margin-left: 0; text-align: left;">About Ashwin Clinic</h2>
+            <h3 style="margin-top: 15px;">Serving the Kattigenahalli & Dwarka Nagar Communities Since 2017</h3>
+            <p>Dr. Ashwin Clinic was founded with a singular, powerful vision: to provide premium, highly accessible, and affordable primary healthcare right on Bagalur Main Road, Yelahanka. We treat common illnesses and minor medical ailments without the need for stressful hospital visits.</p>
+            <p>Our facility prides itself on being a reliable neighborhood health hub. We combine general physician consultations with dedicated orthopedic and dermatological support under one roof, focused on providing rapid recovery for common ailments.</p>
+            
+            <div class="philosophy-grid">
+              <div class="phil-card">
+                <h4>Accessible Care</h4>
+                <p>Located easily on Bagalur Main Rd. Easy walk-in consultations, zero advance booking hassles.</p>
+              </div>
+              <div class="phil-card">
+                <h4>Affordable Care</h4>
+                <p>Transparent pricing, general physician consultations starting at just ₹150.</p>
+              </div>
+              <div class="phil-card">
+                <h4>Compassionate Focus</h4>
+                <p>Active patient listening, understandable medical advice, and dedicated clinical support.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual">
+            <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=800&q=80" alt="Ashwin Clinic Interiors" class="about-clinic-img">
+          </div>
+        </div>
+
+        <!-- Doctor Profile Card -->
+        <div class="doctor-profile-section">
+          <div class="container">
+            <div class="doctor-grid">
+              <div class="doctor-image-wrapper">
+                <span class="doctor-tag">Founder & Chief Physician</span>
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Dr. Ashwin" class="doctor-img">
+              </div>
+              
+              <div class="doctor-info">
+                <h3>Dr. Ashwin</h3>
+                <div class="doctor-subtitle">General Physician & Director (MBBS, MD)</div>
+                <p class="doctor-bio">Dr. Ashwin is an exceptionally dedicated and trusted neighborhood general physician in Bengaluru. Boasting over a decade of comprehensive clinical practice, he specializes in managing viral fevers, chronic headaches, gastrointestinal infections, and long-term diabetes or hypertension care.</p>
+                <p class="doctor-bio">Known for his compassionate patient communication and precise diagnoses, Dr. Ashwin ensures that every clinical visit is reassuring, clear, and leads to rapid healing.</p>
+                
+                <div class="doctor-meta-grid">
+                  <div class="meta-box">
+                    <svg class="icon meta-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    <div class="meta-text">
+                      <h5>Qualifications</h5>
+                      <p>MBBS, MD (General Medicine)</p>
+                    </div>
+                  </div>
+                  <div class="meta-box">
+                    <svg class="icon meta-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 2 22 6.48 22 12s-4.48 10-10.01 10zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                    <div class="meta-text">
+                      <h5>Experience</h5>
+                      <p>10+ Years in Primary Care</p>
+                    </div>
+                  </div>
+                  <div class="meta-box">
+                    <svg class="icon meta-icon" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.2c.28-.27.36-.67.25-1.02A11.36 11.36 0 0 0 8.5 5c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/></svg>
+                    <div class="meta-text">
+                      <h5>Consultation</h5>
+                      <p>₹150 (Clinic visit fee)</p>
+                    </div>
+                  </div>
+                  <div class="meta-box">
+                    <svg class="icon meta-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    <div class="meta-text">
+                      <h5>Languages</h5>
+                      <p>Kannada, Hindi, English</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT PAGE SECTION
+         ========================================================================== -->
+    <section id="contact" class="page-section section-padding">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Reach Out / Book Consultation</h2>
+          <p class="section-subtitle">Get in touch via our instant dynamic form, call us directly, or trace driving instructions easily.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact details info panels -->
+          <div class="contact-info-panel">
+            <div class="contact-card-v2">
+              <div class="contact-icon-circle">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <div class="contact-card-v2-text">
+                <h4>Clinic Address</h4>
+                <p>20, Bagalur Main Rd, Chidananda Reddy Layout, Dwarka Nagar, Bengaluru, Karnataka 560064</p>
+              </div>
+            </div>
+
+            <div class="contact-card-v2">
+              <div class="contact-icon-circle">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.2c.28-.27.36-.67.25-1.02A11.36 11.36 0 0 0 8.5 5c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/></svg>
+              </div>
+              <div class="contact-card-v2-text">
+                <h4>Direct Phone & WhatsApp</h4>
+                <p>Phone: +91 99648 64813</p>
+                <p>WhatsApp: +91 99648 64813</p>
+              </div>
+            </div>
+
+            <div class="contact-card-v2">
+              <div class="contact-icon-circle">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 2 22 6.48 22 12s-4.48 10-10.01 10zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+              </div>
+              <div class="contact-card-v2-text" style="width: 100%;">
+                <h4>Consultation Timings</h4>
+                <table class="hours-table">
+                  <tr>
+                    <td>Monday</td>
+                    <td>9:00 AM – 1:00 PM</td>
+                    <td>5:00 PM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Tuesday</td>
+                    <td>9:00 AM – 1:00 PM</td>
+                    <td>5:00 PM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Wednesday</td>
+                    <td>9:00 AM – 1:00 PM</td>
+                    <td>5:00 PM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Thursday</td>
+                    <td>9:00 AM – 1:00 PM</td>
+                    <td>5:00 PM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Friday</td>
+                    <td>9:00 AM – 1:00 PM</td>
+                    <td>5:00 PM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td>Saturday</td>
+                    <td>9:00 AM – 1:00 PM</td>
+                    <td>5:00 PM – 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <td class="hours-highlight">Sunday</td>
+                    <td colspan="2" class="hours-highlight" style="text-align: right;">Closed</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact/Booking Form Panel -->
+          <div class="contact-form-panel">
+            <h3 class="form-title">Consultation Request</h3>
+            <p class="form-subtitle">Fill in your information to request a consultation callback. Our staff will confirm your slot via SMS/Call.</p>
+            
+            <form id="bookingForm" onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" id="fullName" class="form-input" placeholder="e.g. Suresh Kumar">
+                <span class="form-error" id="nameError">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="phoneNumber" class="form-label">Phone Number</label>
+                  <input type="tel" id="phoneNumber" class="form-input" placeholder="10-digit mobile number">
+                  <span class="form-error" id="phoneError">Please enter a valid 10-digit phone number.</span>
+                </div>
+                <div class="form-group">
+                  <label for="preferredDate" class="form-label">Preferred Date</label>
+                  <input type="date" id="preferredDate" class="form-input">
+                  <span class="form-error" id="dateError">Please pick a future consultation date.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reqService" class="form-label">Service Required</label>
+                <select id="reqService" class="form-input" style="height: 48px; display: block; width: 100%;">
+                  <option value="General Consultation">General Consultation (₹150)</option>
+                  <option value="Fever Treatment">Fever Treatment</option>
+                  <option value="Influenza Care">Influenza / Cold & Flu Care</option>
+                  <option value="GI & Diarrhoea">GI & Diarrhoea Treatment</option>
+                  <option value="Injection Therapy">Injection Therapy</option>
+
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="formMessage" class="form-label">Symptoms / Message</label>
+                <textarea id="formMessage" class="form-input" placeholder="Describe symptoms briefly (e.g. high body temperature, cough, sore throat since yesterday)"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+                Submit Consultation Request
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Google Map Section (Large responsive iframe) -->
+        <div class="contact-maps-section">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.6429598687796!2d77.62562477591873!3d13.121815111585802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1907cbcf958f%3A0xea84c8be1e6dc817!2s20%2C%20Bagalur%20Main%20Rd%2C%20Chidananda%20Reddy%20Layout%2C%20Dwarka%20Nagar%2C%20Kattigenahalli%2C%20Bengaluru%2C%20Karnataka%20560064!5e0!3m2!1sen!2sin!4v1717145000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <h4>Dr. Ashwin Clinic</h4>
+          <p>Highly trusted community medical clinic on Bagalur Main Road, Bengaluru. Delivering affordable, accessible, and compassionate health services since 2017.</p>
+          <div class="logo-area" style="margin-top: 15px;">
+            <div class="logo-icon" style="background: var(--accent);">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M19 10.5h-5.5V5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v5.5H5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5h5.5V19c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-5.5H19c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5z"/></svg>
+            </div>
+            <span style="font-weight: 800; font-family: var(--font-headings); font-size: 1.15rem; color: #FFF;">Ashwin Clinic</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home" onclick="navigateToSection('home')">Home</a></li>
+            <li><a href="#services" onclick="navigateToSection('services')">Clinical Services</a></li>
+            <li><a href="#about" onclick="navigateToSection('about')">About Chief Doctor</a></li>
+            <li><a href="#contact" onclick="navigateToSection('contact')">Reach Contact & Directions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <div class="footer-contact-details">
+            <div class="footer-contact-item">
+              <svg class="icon" style="width:18px; height:18px;" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <span>20, Bagalur Main Rd, Chidananda Reddy Layout, Dwarka Nagar, Bengaluru, Karnataka 560064</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="icon" style="width:18px; height:18px;" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              <span>+91 99648 64813</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr. Ashwin Clinic. All Rights Reserved.</p>
+        <p>Built with Care for Bengaluru Residents</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODALS & FLOATING ACTIONS
+       ========================================================================== -->
+  <!-- Service details dynamic modal -->
+  <div class="modal-overlay" id="serviceModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeServiceModal()" aria-label="Close details">
+        <svg class="icon" style="width:20px; height:20px;" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+      <div class="modal-header-icon" id="mdlIcon">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+      </div>
+      <h3 class="modal-title" id="mdlTitle">Service Title</h3>
+      <div class="modal-body" id="mdlBody">
+        <!-- Content will be injected dynamically via JS -->
+      </div>
+      <div style="display: flex; gap: 15px;">
+        <button class="btn btn-primary" style="flex: 1;" onclick="closeServiceModal(); navigateToSection('contact')">Request Consultation</button>
+        <a id="mdlWhatsAppBtn" href="https://wa.me/919964864813" target="_blank" class="btn btn-accent" style="background-color: var(--whatsapp);">
+          WhatsApp Inquiry
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Form Success Modal -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-content text-center">
+      <div class="success-modal">
+        <div class="success-icon-wrapper">
+          <svg class="checkmark-svg" viewBox="0 0 52 52">
+            <circle cx="26" cy="26" r="25" fill="none" stroke="currentColor" stroke-width="4"/>
+            <path fill="none" stroke="currentColor" stroke-width="4" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+          </svg>
+        </div>
+        <h3>Booking Request Received!</h3>
+        <p id="successMessage">Thank you! Your consultation request has been successfully registered. Our clinical assistant will reach out to you at <strong>+91 XXXXX XXXXX</strong> shortly to finalize your consultation time slot.</p>
+        <button class="btn btn-primary" onclick="closeSuccessModal()" style="padding: 10px 30px;">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919964864813?text=Hello%20Ashwin%20Clinic%2C%20I%20would%20like%20to%20inquire%20about%20a%20consultation." target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+    <svg class="icon" style="width: 32px; height: 32px;" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.637-1.03-5.115-2.905-6.99C16.656 1.876 14.18 1.84 11.54 1.84 6.105 1.84 1.684 6.257 1.68 11.701c-.001 1.706.452 3.375 1.312 4.87L2.005 21.01l4.642-1.856zm12.181-7.234c-.316-.158-1.87-.923-2.185-1.039-.315-.115-.545-.174-.775.174-.23.348-.89 1.102-1.09 1.332-.2.23-.4.258-.716.1-.315-.158-1.333-.49-2.54-1.566-.938-.837-1.572-1.871-1.756-2.185-.184-.315-.02-.486.138-.643.143-.142.316-.369.474-.553.158-.184.21-.316.316-.527.105-.211.052-.395-.026-.553-.079-.158-.775-1.87-1.063-2.565-.28-.675-.563-.583-.775-.594-.2-.011-.43-.012-.66-.012-.23 0-.604.086-.92.428-.316.342-1.207 1.18-1.207 2.878 0 1.698 1.235 3.333 1.408 3.563.173.23 2.43 3.71 5.887 5.201.822.355 1.463.567 1.963.726.825.262 1.576.225 2.169.137.662-.1 1.87-.765 2.133-1.467.264-.702.264-1.303.185-1.428-.079-.126-.296-.21-.612-.368z"/>
+    </svg>
+    <span class="floating-whatsapp-tooltip">Need Help? WhatsApp Us</span>
+  </a>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="scrollToTop()">
+    <svg class="icon" viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+  </button>
+
+  <!-- Persistent Mobile Sticky Call Button -->
+  <a href="tel:+919964864813" class="mobile-sticky-call">
+    <svg class="icon" style="width: 20px; height: 20px;" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    Call Ashwin Clinic: +91 99648 64813
+  </a>
+
+  <!-- ==========================================================================
+       INTERACTIVE JAVASCRIPT CONTROLLER
+       ========================================================================== -->
+  <script>
+    /* ==========================================
+       1. GLOBAL STATE & NAVIGATION
+       ========================================== */
+    // Tab Navigation SPA Logic
+    function navigateToSection(sectionId) {
+      // 1. Hide all page sections
+      const sections = document.querySelectorAll('.page-section');
+      sections.forEach(sec => {
+        sec.classList.remove('active-section');
+      });
+
+      // 2. Show the target section
+      const targetSec = document.getElementById(sectionId);
+      if (targetSec) {
+        targetSec.classList.add('active-section');
+      }
+
+      // 3. Update Nav Links active state in both desktop & mobile headers
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${sectionId}`) {
+          link.classList.add('active');
+        }
+      });
+
+      // 4. Scroll to top of viewport
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      // 5. Close mobile hamburger menu drawer if open
+      const navMenu = document.getElementById('navMenu');
+      const hamburgerIcon = document.getElementById('hamburgerIcon');
+      if (navMenu.classList.contains('open')) {
+        navMenu.classList.remove('open');
+        // Reset icon
+        hamburgerIcon.setAttribute('d', 'M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z');
+      }
+    }
+
+    // Direct routing based on URL hash if direct loaded
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.substring(1);
+      if (hash && ['home', 'services', 'about', 'contact'].includes(hash)) {
+        navigateToSection(hash);
+      } else {
+        navigateToSection('home');
+      }
+    });
+
+    /* ==========================================
+       2. MOBILE HAMBURGER MENU DRAWER
+       ========================================== */
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    const hamburgerIcon = document.getElementById('hamburgerIcon');
+
+    hamburger.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+      if (navMenu.classList.contains('open')) {
+        // Change to close icon "X"
+        hamburgerIcon.setAttribute('d', 'M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z');
+      } else {
+        // Change back to hamburger icon
+        hamburgerIcon.setAttribute('d', 'M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z');
+      }
+    });
+
+    /* ==========================================
+       3. SCROLL DETECTOR (HEADER SIZE & BACK-TO-TOP)
+       ========================================== */
+    const header = document.getElementById('header');
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      // Glassmorphic header contraction on scroll
+      if (window.scrollY > 50) {
+        header.classList.add('header-scrolled');
+      } else {
+        header.classList.remove('header-scrolled');
+      }
+
+      // Back-to-top button appearance
+      if (window.scrollY > 300) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ==========================================
+       5. SERVICES DATA & DETAIL MODAL
+       ========================================== */
+    const servicesData = {
+      fever: {
+        title: "Fever Treatment",
+        icon: `<svg class="icon" viewBox="0 0 24 24"><path d="M15 13V5c0-1.66-1.34-3-3-3S9 3.34 9 5v8c-1.21.91-2 2.37-2 4 0 2.76 2.24 5 5 5s5-2.24 5-5c0-1.63-.79-3.09-2-4zm-3-9c.55 0 1 .45 1 1v3h-2V5c0-.55.45-1 1-1z"/></svg>`,
+        body: `
+          <p>We provide accurate clinical assessment, screening, and therapy for all categories of acute and chronic fevers, including viral fevers, malaria, dengue, and typhoid.</p>
+          <p><strong>Our Clinical Approach Includes:</strong></p>
+          <ul class="modal-bullet-list">
+            <li>Symptom management and vital statistics monitoring (temperature, heart rate, blood pressure).</li>
+            <li>On-site rapid diagnostic testing to determine the bacterial or viral root cause.</li>
+            <li>Tailored therapeutic plans to combat high temperature, body aches, and dehydration.</li>
+            <li>Supportive advice on hydration management, electrolyte replacement, and solid recovery rest.</li>
+          </ul>
+        `,
+        waQuery: "Fever%20Treatment%20Inquiry"
+      },
+      influenza: {
+        title: "Cold & Flu Care",
+        icon: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 10h3l-4 4-4-4h3V8h2v4z"/></svg>`,
+        body: `
+          <p>We deliver gentle, expert care for acute respiratory infections, seasonal influenza, common colds, sore throat, and persistent hacking coughs.</p>
+          <p><strong>Our Clinical Approach Includes:</strong></p>
+          <ul class="modal-bullet-list">
+            <li>Detailed check of throat, respiratory tract, and breathing quality.</li>
+            <li>Symptomatic therapies to reduce sinus pressure, nasal congestion, and sore throat swelling.</li>
+            <li>Prescription of highly-targeted antivirals, antihistamines, and therapeutic cough syrups.</li>
+            <li>Clear guidance on vapor inhalation, rest, and dietary adjustments to strengthen immunity.</li>
+          </ul>
+        `,
+        waQuery: "Cold%20and%20Flu%20Care%20Inquiry"
+      },
+      diarrhoea: {
+        title: "GI Issues & Diarrhoea",
+        icon: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>`,
+        body: `
+          <p>Dedicated rehydration therapy and treatment for gastroenteritis, food poisoning, acute diarrhoea, bloating, abdominal pain, and digestive distress.</p>
+          <p><strong>Our Clinical Approach Includes:</strong></p>
+          <ul class="modal-bullet-list">
+            <li>Rapid evaluation of patient hydration status (skin turgor, tongue moisture, vital signs).</li>
+            <li>Direct administration of high-grade oral rehydration salts (ORS) and custom electrolyte regimes.</li>
+            <li>Targeted prescription of anti-diarrhoeals, intestinal probiotics, and anti-spasmodic drugs.</li>
+            <li>Clear, easy-to-follow guidelines on soft diets (BRAT diet) and safe hydration.</li>
+          </ul>
+        `,
+        waQuery: "GI%20and%20Diarrhoea%20Inquiry"
+      },
+      injections: {
+        title: "Safe Injection Therapy",
+        icon: `<svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>`,
+        body: `
+          <p>Safe and sterile clinic administration of Intramuscular (IM) and Intravenous (IV) non-surgical injection treatments prescribed for active therapy.</p>
+          <p><strong>Our Services Include:</strong></p>
+          <ul class="modal-bullet-list">
+            <li>Administration of prescribed antibiotics, pain relievers, and anti-emetics.</li>
+            <li>Vitamin therapy shots (e.g. Vitamin D3, Vitamin B12) for diagnosed chronic deficiencies.</li>
+            <li>Strict adherence to international clinical standards of hygiene and disposable sterile equipment.</li>
+            <li>Immediate post-injection observation to guarantee absolute safety and comfort.</li>
+          </ul>
+        `,
+        waQuery: "Injection%20Therapy%20Inquiry"
+      },
+      consult: {
+        title: "General Medical Consultation",
+        icon: `<svg class="icon" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>`,
+        body: `
+          <p>Compassionate clinical evaluations for an expansive range of health concerns: chronic fatigue, joint pain, blood pressure tracking, diabetes screening, and preventative wellness reviews.</p>
+          <p><strong>Our Services Include:</strong></p>
+          <ul class="modal-bullet-list">
+            <li>Patient listening and thorough exploration of your physical history.</li>
+            <li>Comprehensive basic screening (checking blood pressure, heart rate, blood sugar, weight).</li>
+            <li>Expert medical advice and prescription of top-tier, affordable medications.</li>
+            <li>Referrals to reliable local diagnostic centers/specialists if complex surgical needs are found.</li>
+          </ul>
+        `,
+        waQuery: "General%20Consultation%20Inquiry"
+      }
+    };
+
+    function openServiceModal(serviceKey) {
+      const srv = servicesData[serviceKey];
+      if (!srv) return;
+
+      document.getElementById('mdlIcon').innerHTML = srv.icon;
+      document.getElementById('mdlTitle').textContent = srv.title;
+      document.getElementById('mdlBody').innerHTML = srv.body;
+      
+      // Configure WhatsApp button
+      const waBase = "https://wa.me/919964864813?text=";
+      const message = encodeURIComponent(`Hello Ashwin Clinic, I would like to inquire about: ${srv.title}.`);
+      document.getElementById('mdlWhatsAppBtn').setAttribute('href', waBase + message);
+
+      document.getElementById('serviceModal').classList.add('active');
+    }
+
+    function closeServiceModal() {
+      document.getElementById('serviceModal').classList.remove('active');
+    }
+
+    // Close modal if user clicks outside of modal content
+    document.getElementById('serviceModal').addEventListener('click', (e) => {
+      if (e.target === document.getElementById('serviceModal')) {
+        closeServiceModal();
+      }
+    });
+
+    // Helper function to transition from home links directly to details
+    function goToService(serviceKey) {
+      navigateToSection('services');
+      setTimeout(() => {
+        openServiceModal(serviceKey);
+      }, 500);
+    }
+
+    /* ==========================================
+       6. INTERACTIVE CONTACT FORM VALIDATION & SIMULATED SUBMIT
+       ========================================== */
+    // Set date input min as today
+    const dateInput = document.getElementById('preferredDate');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+    dateInput.value = today;
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phoneNumber').value.trim();
+      const date = document.getElementById('preferredDate').value;
+      const service = document.getElementById('reqService').value;
+
+      let isValid = true;
+
+      // 1. Name validation
+      if (name.length < 2) {
+        document.getElementById('nameError').style.display = 'block';
+        document.getElementById('fullName').style.borderColor = 'var(--red-error)';
+        isValid = false;
+      } else {
+        document.getElementById('nameError').style.display = 'none';
+        document.getElementById('fullName').style.borderColor = '#D5DBDB';
+      }
+
+      // 2. Phone validation (10 digit standard Indian mobile number)
+      const phoneRegex = /^[6-9]\d{9}$/;
+      if (!phoneRegex.test(phone)) {
+        document.getElementById('phoneError').style.display = 'block';
+        document.getElementById('phoneNumber').style.borderColor = 'var(--red-error)';
+        isValid = false;
+      } else {
+        document.getElementById('phoneError').style.display = 'none';
+        document.getElementById('phoneNumber').style.borderColor = '#D5DBDB';
+      }
+
+      // 3. Date validation
+      if (!date) {
+        document.getElementById('dateError').style.display = 'block';
+        document.getElementById('preferredDate').style.borderColor = 'var(--red-error)';
+        isValid = false;
+      } else {
+        document.getElementById('dateError').style.display = 'none';
+        document.getElementById('preferredDate').style.borderColor = '#D5DBDB';
+      }
+
+      if (isValid) {
+        // Simulate loading state on button
+        const submitBtn = event.target.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = `
+          <svg class="icon animate-spin" style="animation: spin 1s linear infinite;" viewBox="0 0 24 24"><path d="M12 4V2C6.48 2 2 6.48 2 12h2c0-4.41 3.59-8 8-8zm0 16v2c5.52 0 10-4.48 10-10h-2c0 4.41-3.59 8-8 8z"/></svg>
+          Processing Callback Slot...
+        `;
+
+        // CSS inline animation for loading spinner
+        const spinStyle = document.createElement('style');
+        spinStyle.innerHTML = "@keyframes spin { 100% { transform: rotate(360deg); } }";
+        document.head.appendChild(spinStyle);
+
+        setTimeout(() => {
+          // Success Response State
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+
+          // Open Success Modal with injected phone & details
+          const modalPhone = phone.replace(/(\d{5})(\d{5})/, "$1-$2");
+          document.getElementById('successMessage').innerHTML = `
+            Thank you, <strong>${name}</strong>! Your consultation request for <strong>${service}</strong> on <strong>${date}</strong> has been successfully registered. 
+            <br><br>
+            Our clinical scheduler will reach out to you at <strong>+91 ${modalPhone}</strong> within 15-30 minutes to confirm your clinic time slot.
+          `;
+          
+          // Show Success Modal
+          document.getElementById('successModal').classList.add('active');
+
+          // Reset Form
+          document.getElementById('bookingForm').reset();
+          dateInput.value = today;
+        }, 1500);
+      }
+    }
+
+    function closeSuccessModal() {
+      document.getElementById('successModal').classList.remove('active');
+    }
+
+    // Close success modal if user clicks outside of modal content
+    document.getElementById('successModal').addEventListener('click', (e) => {
+      if (e.target === document.getElementById('successModal')) {
+        closeSuccessModal();
+      }
+    });
+  </script>
+</body>
+</html>
